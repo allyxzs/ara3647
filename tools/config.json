@@ -1,0 +1,33 @@
+{
+ "n": 3647,
+ "name": "Islands & Archipelagos Bearing & Waypoint Calculator",
+ "function": "works bearings for island hops from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#2dd4bf",
+ "layout": "orbit",
+ "port": 36470,
+ "defaults": [
+  36.0,
+  27.0,
+  13.0,
+  0.75
+ ],
+ "result": [
+  45.0,
+  36.87,
+  23.87,
+  60000.0
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 88 #2dd4bf36 62 84 62 102 88 #2dd4bf84 100 36 100 18 88Z\" fill=\"#2dd4bf\"/><path d=\"M60 70 #2dd4bf58 48 44 38 28 40 M60 70 #2dd4bf64 46 80 36 94 40\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
